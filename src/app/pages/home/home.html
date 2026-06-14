@@ -1,1 +1,11 @@
-<p>home works!</p>
+<section class="home">
+    <h1 class="home__title">Últimos posts</h1>
+
+    @if (posts().length === 0) {
+        <p class="home__empty">Aún no hay posts publicados.</p>
+    } @else {
+        @for (post of posts(); track post.slug) {
+            <app-post-card [post]="post" />
+        }
+    }
+</section>

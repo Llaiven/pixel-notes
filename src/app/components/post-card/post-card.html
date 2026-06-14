@@ -1,1 +1,6 @@
-<p>post-card works!</p>
+<a [routerLink]="['/post', post().slug]" class="post-card">
+  <div class="post-card__category">{{ post().category }}</div>
+  <h2 class="post-card__title">{{ post().title }}</h2>
+  <p class="post-card__excerpt">{{ post().excerpt }}</p>
+  <time class="post-card__date">{{ post().date }}</time>
+</a>
