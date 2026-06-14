@@ -1,0 +1,10 @@
+[
+    {
+        "slug": "mi-primer-post",
+        "tittle": "¡Bienvanido a mi blog!",
+        "date": "2026-06-13",
+        "excerpt": "Este es el primer post de mo blog personal, hecho con angular",
+        "category": "General",
+        "file": "mi-primer-post.md"
+    }
+]

@@ -1,0 +1,51 @@
+.navbar {
+    background-color: var(--bg-secondary);
+    border-bottom: 1px solid var(--border-color);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar__container{
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 1rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar__logo{
+    font-family: var(--font-mono);
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-primary);
+
+    &:hover{
+        color: var(--text-primary);
+    }
+}
+
+.navbar__logo-bracket{
+    color: var(--accent);
+}
+
+.navbar__links{
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+
+    a {
+        color: var(--text-secondary);
+        font-weight: 500;
+        transition: color 0.2;
+
+        &:hover {
+            color: var(--text-primary);
+        }
+
+        &:active{
+            color: var(--accent);
+        }
+    }
+}

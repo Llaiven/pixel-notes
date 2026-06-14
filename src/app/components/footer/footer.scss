@@ -1,0 +1,28 @@
+.footer {
+    border-top: 1px solid var(--border-color);
+    background-color: var(--bg-secondary);
+    margin-top: 3rem;
+}
+
+.footer__container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+.footer__heart {
+    color: var(--accent);
+}
+
+.footer__links a {
+    color: var(--text-secondary);
+
+    &:hover {
+        color: var(--accent);
+    }
+}
